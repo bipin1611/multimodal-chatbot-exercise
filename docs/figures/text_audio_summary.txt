@@ -1,0 +1,47 @@
+Section 2.2 — Text & audio data summary
+============================================================
+Text corpus    : 200 queries
+Voice clips    : 40 mp3 files
+Unique tokens  : 87
+Total tokens   : 796
+
+Intent counts:
+  find_location        50
+  ask_hours            40
+  find_event           30
+  ask_description      30
+  ask_contact          26
+  ask_directions       24
+
+Query length (tokens) per intent:
+  ask_contact        n= 26  min= 4  mean=  7.5  max=11
+  ask_description    n= 30  min= 3  mean= 5.97  max= 9
+  ask_directions     n= 24  min= 5  mean= 8.21  max=11
+  ask_hours          n= 40  min= 2  mean= 6.88  max=10
+  find_event         n= 30  min= 3  mean= 7.97  max=10
+  find_location      n= 50  min= 2  mean= 6.56  max=10
+
+Accent distribution (voice subset):
+  us_english                 7
+  uk_english                 7
+  australian_english         7
+  indian_english             7
+  irish_english              6
+  south_african_english      6
+
+Top-15 vocabulary terms:
+  office                   44
+  support                  28
+  centre                   28
+  services                 28
+  reception                20
+  open                     20
+  events                   19
+  study                    15
+  lecture                  15
+  hall                     15
+  desk                     14
+  academic                 14
+  visa                     14
+  immigration              14
+  cafeteria                14

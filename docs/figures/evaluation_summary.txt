@@ -1,0 +1,61 @@
+Section 5 — Consolidated evaluation results
+========================================================================
+
+Component                   Metric                 Value
+------------------------------------------------------------------------
+CLIP+FAISS retrieval        top-1 accuracy         0.260
+  (image -> KB record)      top-3 accuracy         0.420
+                            n images               50
+
+DistilBERT intent           accuracy               0.975
+                            precision (macro)      0.972
+                            recall (macro)         0.967
+                            F1 (macro)             0.966
+                            n val queries          40
+
+Whisper ASR                 mean WER               0.157
+                            std WER                0.167
+                            n clips                40
+
+Fusion (end-to-end)         top-1 KB retrieval     0.760
+                            top-3 KB retrieval     0.860
+                            n val examples         50
+
+Fusion per-modality breakdown:
+  image_only     n=  8  top-1=0.375  top-3=0.500
+  text_only      n= 42  top-1=0.833  top-3=0.929
+
+WER per accent:
+  australian_english       n= 7  mean=0.182  std=0.161  max=0.500
+  indian_english           n= 7  mean=0.101  std=0.066  max=0.167
+  irish_english            n= 6  mean=0.046  std=0.067  max=0.167
+  south_african_english    n= 6  mean=0.335  std=0.203  max=0.500
+  uk_english               n= 7  mean=0.183  std=0.191  max=0.600
+  us_english               n= 7  mean=0.106  std=0.092  max=0.286
+
+CLIP retrieval per category:
+  cafeteria          n= 3  top-1=0.000  top-3=0.000
+  faculty_office     n= 9  top-1=0.111  top-3=0.222
+  lab                n= 1  top-1=1.000  top-3=1.000
+  lecture_hall       n=13  top-1=0.077  top-3=0.385
+  lounge             n= 4  top-1=0.250  top-3=0.500
+  main_building      n= 8  top-1=0.375  top-3=0.375
+  prayer_room        n= 1  top-1=1.000  top-3=1.000
+  reception          n= 2  top-1=0.000  top-3=0.000
+  recreational       n= 3  top-1=0.667  top-3=0.667
+  student_service    n= 3  top-1=0.333  top-3=0.667
+  studio             n= 3  top-1=0.667  top-3=1.000
+
+Intent classifier per-class report:
+                 precision    recall  f1-score   support
+
+  find_location      1.000     1.000     1.000        10
+      ask_hours      1.000     1.000     1.000         8
+     find_event      1.000     1.000     1.000         6
+    ask_contact      1.000     0.800     0.889         5
+ask_description      1.000     1.000     1.000         6
+ ask_directions      0.833     1.000     0.909         5
+
+       accuracy                          0.975        40
+      macro avg      0.972     0.967     0.966        40
+   weighted avg      0.979     0.975     0.975        40

@@ -1,0 +1,20 @@
+Section 2.1 — Visual data summary
+==================================================
+Total images : 50
+Categories   : 11
+
+Per-category counts:
+  lecture_hall        13
+  faculty_office       9
+  main_building        8
+  lounge               4
+  cafeteria            3
+  recreational         3
+  student_service      3
+  studio               3
+  reception            2
+  lab                  1
+  prayer_room          1
+
+Manifest-tracked entries:
+  50 items recorded with source URLs in data/images/manifest.json

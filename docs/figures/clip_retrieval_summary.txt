@@ -1,0 +1,22 @@
+Section 4.1 — CLIP+FAISS retrieval demo results
+================================================================
+
+[image_to_kb] User uploads a photo of the cafeteria
+  cos=0.325  Innovation Lab & Co-working Space [lab]
+  cos=0.316  Student Lounge [lounge]
+  cos=0.313  Academic Support Centre [student_service]
+
+[image_to_kb] User uploads a photo of the auditorium
+  cos=0.247  Visa & Immigration Office [student_service]
+  cos=0.242  Audio & Visual Studio [studio]
+  cos=0.230  Innovation Lab & Co-working Space [lab]
+
+[text_to_image] User asks 'show me the photo studio'
+  cos=0.308  data/images/studio/vt_green_screen_studio.jpg [studio]
+  cos=0.284  data/images/studio/vt_photo_studio_2.jpg [studio]
+  cos=0.271  data/images/studio/vt_photo_studio_1.jpg [studio]
+
+[image_to_image] Find images most similar to the exterior shot
+  cos=0.897  data/images/main_building/alte_post_berlin_hp.webp [main_building]
+  cos=0.789  data/images/main_building/vt_main_entrance_360.jpg [main_building]
+  cos=0.677  data/images/recreational/vt_rooftop_terrace_2.jpg [recreational]

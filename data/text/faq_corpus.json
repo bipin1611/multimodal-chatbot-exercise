@@ -1,0 +1,1417 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Section 2.2 — Labelled FAQ corpus for the campus chatbot. Each query is tagged with intent and target knowledge-base location. Used to fine-tune the DistilBERT intent classifier (Section 4.2) and as the source pool for synthetic voice generation.",
+  "intents": [
+    "find_location",
+    "ask_hours",
+    "find_event",
+    "ask_contact",
+    "ask_description",
+    "ask_directions"
+  ],
+  "total_queries": 200,
+  "seed": 42,
+  "generated_by": "scripts/generate_text_corpus.py",
+  "queries": [
+    {
+      "id": "q001",
+      "text": "Are there any events at the reception desk?",
+      "intent": "find_event",
+      "target_location": "reception",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q002",
+      "text": "Library & quiet study area events",
+      "intent": "find_event",
+      "target_location": "library_reading_room",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q003",
+      "text": "I'm looking for the academic support centre",
+      "intent": "find_location",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q004",
+      "text": "What does the visa & immigration office do?",
+      "intent": "ask_description",
+      "target_location": "visa_immigration",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q005",
+      "text": "Cafeteria location",
+      "intent": "find_location",
+      "target_location": "cafeteria",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q006",
+      "text": "Tell me about events at the accommodation services office",
+      "intent": "find_event",
+      "target_location": "accommodation_office",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q007",
+      "text": "I'm looking for the visa & immigration office",
+      "intent": "find_location",
+      "target_location": "visa_immigration",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q008",
+      "text": "What is the accommodation services office?",
+      "intent": "ask_description",
+      "target_location": "accommodation_office",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q009",
+      "text": "What's the alte post main building for?",
+      "intent": "ask_description",
+      "target_location": "alte_post_main",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q010",
+      "text": "How do I contact the accommodation services office?",
+      "intent": "ask_contact",
+      "target_location": "accommodation_office",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q011",
+      "text": "Where is computer science & informatics faculty office located?",
+      "intent": "find_location",
+      "target_location": "cs_faculty_office",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q012",
+      "text": "I'm looking for the library & quiet study area",
+      "intent": "find_location",
+      "target_location": "library_reading_room",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q013",
+      "text": "How do I walk to the student lounge from reception?",
+      "intent": "ask_directions",
+      "target_location": "student_lounge",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q014",
+      "text": "Is the language support centre open on weekends?",
+      "intent": "ask_hours",
+      "target_location": "language_support_centre",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q015",
+      "text": "What kind of place is the it laboratory?",
+      "intent": "ask_description",
+      "target_location": "it_laboratory",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q016",
+      "text": "Tell me about events at the reception desk",
+      "intent": "find_event",
+      "target_location": "reception",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q017",
+      "text": "Where is lecture hall a located?",
+      "intent": "find_location",
+      "target_location": "lecture_hall_a",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q018",
+      "text": "Which floor is the library & quiet study area on?",
+      "intent": "find_location",
+      "target_location": "library_reading_room",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q019",
+      "text": "Is the cafeteria open today?",
+      "intent": "ask_hours",
+      "target_location": "cafeteria",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q020",
+      "text": "Is there anything on at the rooftop terrace today?",
+      "intent": "find_event",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q021",
+      "text": "Career services office hours?",
+      "intent": "ask_hours",
+      "target_location": "career_services",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q022",
+      "text": "Which floor is the cafeteria on?",
+      "intent": "find_location",
+      "target_location": "cafeteria",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q023",
+      "text": "Can you describe the lecture hall b?",
+      "intent": "ask_description",
+      "target_location": "lecture_hall_b",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q024",
+      "text": "What events are scheduled in the academic support centre?",
+      "intent": "find_event",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q025",
+      "text": "When does the cafeteria close?",
+      "intent": "ask_hours",
+      "target_location": "cafeteria",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q026",
+      "text": "How do I get to the language support centre?",
+      "intent": "ask_directions",
+      "target_location": "language_support_centre",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q027",
+      "text": "Contact details for the audio & visual studio",
+      "intent": "ask_contact",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q028",
+      "text": "What is the phone number for the cafeteria?",
+      "intent": "ask_contact",
+      "target_location": "cafeteria",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q029",
+      "text": "Is the visa & immigration office open on weekends?",
+      "intent": "ask_hours",
+      "target_location": "visa_immigration",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q030",
+      "text": "Describe the career services office",
+      "intent": "ask_description",
+      "target_location": "career_services",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q031",
+      "text": "What events are scheduled in the library & quiet study area?",
+      "intent": "find_event",
+      "target_location": "library_reading_room",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q032",
+      "text": "It laboratory events",
+      "intent": "find_event",
+      "target_location": "it_laboratory",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q033",
+      "text": "Accommodation services office timings",
+      "intent": "ask_hours",
+      "target_location": "accommodation_office",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q034",
+      "text": "Is the reception desk open on weekends?",
+      "intent": "ask_hours",
+      "target_location": "reception",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q035",
+      "text": "How do I walk to the reception desk from reception?",
+      "intent": "ask_directions",
+      "target_location": "reception",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q036",
+      "text": "Language support centre description",
+      "intent": "ask_description",
+      "target_location": "language_support_centre",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q037",
+      "text": "Who do I email at the alte post main building?",
+      "intent": "ask_contact",
+      "target_location": "alte_post_main",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q038",
+      "text": "How do I walk to the academic support centre from reception?",
+      "intent": "ask_directions",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q039",
+      "text": "Email for the cafeteria?",
+      "intent": "ask_contact",
+      "target_location": "cafeteria",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q040",
+      "text": "Where is the computer science & informatics faculty office?",
+      "intent": "find_location",
+      "target_location": "cs_faculty_office",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q041",
+      "text": "Is the student lounge open on Sundays?",
+      "intent": "ask_hours",
+      "target_location": "student_lounge",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q042",
+      "text": "What are the opening hours of the rooftop terrace?",
+      "intent": "ask_hours",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q043",
+      "text": "Lecture hall b description",
+      "intent": "ask_description",
+      "target_location": "lecture_hall_b",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q044",
+      "text": "Give me directions to the career services office",
+      "intent": "ask_directions",
+      "target_location": "career_services",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q045",
+      "text": "Is there anything on at the audio & visual studio today?",
+      "intent": "find_event",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q046",
+      "text": "How do I get to the it laboratory?",
+      "intent": "ask_directions",
+      "target_location": "it_laboratory",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q047",
+      "text": "Who works at the academic support centre?",
+      "intent": "ask_contact",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q048",
+      "text": "Where is the career services office?",
+      "intent": "find_location",
+      "target_location": "career_services",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q049",
+      "text": "Show me events at the language support centre",
+      "intent": "find_event",
+      "target_location": "language_support_centre",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q050",
+      "text": "I'm looking for the lecture hall b",
+      "intent": "find_location",
+      "target_location": "lecture_hall_b",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q051",
+      "text": "What is the library & quiet study area?",
+      "intent": "ask_description",
+      "target_location": "library_reading_room",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q052",
+      "text": "How can I reach the language support centre?",
+      "intent": "ask_contact",
+      "target_location": "language_support_centre",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q053",
+      "text": "How do I walk to the language support centre from reception?",
+      "intent": "ask_directions",
+      "target_location": "language_support_centre",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q054",
+      "text": "Any upcoming events at the audio & visual studio?",
+      "intent": "find_event",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q055",
+      "text": "Tell me about the academic support centre",
+      "intent": "ask_description",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q056",
+      "text": "How do I get to the alte post main building?",
+      "intent": "ask_directions",
+      "target_location": "alte_post_main",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q057",
+      "text": "What time does the alte post main building shut?",
+      "intent": "ask_hours",
+      "target_location": "alte_post_main",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q058",
+      "text": "Is the academic support centre open on Sundays?",
+      "intent": "ask_hours",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q059",
+      "text": "Is the alte post main building open on Sundays?",
+      "intent": "ask_hours",
+      "target_location": "alte_post_main",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q060",
+      "text": "How do I find the academic support centre?",
+      "intent": "find_location",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q061",
+      "text": "Audio & visual studio hours?",
+      "intent": "ask_hours",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q062",
+      "text": "Can I use the accommodation services office in the evening?",
+      "intent": "ask_hours",
+      "target_location": "accommodation_office",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q063",
+      "text": "What events are scheduled in the language support centre?",
+      "intent": "find_event",
+      "target_location": "language_support_centre",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q064",
+      "text": "How do I find the reception desk?",
+      "intent": "find_location",
+      "target_location": "reception",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q065",
+      "text": "Is the library & quiet study area open on Sundays?",
+      "intent": "ask_hours",
+      "target_location": "library_reading_room",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q066",
+      "text": "Academic support centre — where?",
+      "intent": "find_location",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q067",
+      "text": "Show me events at the student lounge",
+      "intent": "find_event",
+      "target_location": "student_lounge",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q068",
+      "text": "Give me directions to the alte post main building",
+      "intent": "ask_directions",
+      "target_location": "alte_post_main",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q069",
+      "text": "What's happening at the lecture hall b this week?",
+      "intent": "find_event",
+      "target_location": "lecture_hall_b",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q070",
+      "text": "Career services office description",
+      "intent": "ask_description",
+      "target_location": "career_services",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q071",
+      "text": "What time does the accommodation services office shut?",
+      "intent": "ask_hours",
+      "target_location": "accommodation_office",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q072",
+      "text": "Where is it laboratory located?",
+      "intent": "find_location",
+      "target_location": "it_laboratory",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q073",
+      "text": "Point me to the language support centre please",
+      "intent": "find_location",
+      "target_location": "language_support_centre",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q074",
+      "text": "What is the phone number for the alte post main building?",
+      "intent": "ask_contact",
+      "target_location": "alte_post_main",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q075",
+      "text": "Which floor is the group study room 2.04 on?",
+      "intent": "find_location",
+      "target_location": "group_study_room_204",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q076",
+      "text": "When does the visa & immigration office close?",
+      "intent": "ask_hours",
+      "target_location": "visa_immigration",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q077",
+      "text": "Point me to the group study room 2.04 please",
+      "intent": "find_location",
+      "target_location": "group_study_room_204",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q078",
+      "text": "Who works at the audio & visual studio?",
+      "intent": "ask_contact",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q079",
+      "text": "Academic support centre events",
+      "intent": "find_event",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q080",
+      "text": "Tell me about the library & quiet study area",
+      "intent": "ask_description",
+      "target_location": "library_reading_room",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q081",
+      "text": "When does the reception desk close?",
+      "intent": "ask_hours",
+      "target_location": "reception",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q082",
+      "text": "Can you describe the lecture hall a?",
+      "intent": "ask_description",
+      "target_location": "lecture_hall_a",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q083",
+      "text": "Tell me about events at the cafeteria",
+      "intent": "find_event",
+      "target_location": "cafeteria",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q084",
+      "text": "Is the career services office open today?",
+      "intent": "ask_hours",
+      "target_location": "career_services",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q085",
+      "text": "Best route to the audio & visual studio?",
+      "intent": "ask_directions",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q086",
+      "text": "Which floor is the reception desk on?",
+      "intent": "find_location",
+      "target_location": "reception",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q087",
+      "text": "Can I use the student lounge in the evening?",
+      "intent": "ask_hours",
+      "target_location": "student_lounge",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q088",
+      "text": "How do I find the student lounge?",
+      "intent": "find_location",
+      "target_location": "student_lounge",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q089",
+      "text": "When does the library & quiet study area close?",
+      "intent": "ask_hours",
+      "target_location": "library_reading_room",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q090",
+      "text": "Which floor is the audio & visual studio on?",
+      "intent": "find_location",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q091",
+      "text": "How do I get to the rooftop terrace?",
+      "intent": "ask_directions",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q092",
+      "text": "Where is the alte post main building?",
+      "intent": "find_location",
+      "target_location": "alte_post_main",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q093",
+      "text": "When does the academic support centre open?",
+      "intent": "ask_hours",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q094",
+      "text": "Email for the career services office?",
+      "intent": "ask_contact",
+      "target_location": "career_services",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q095",
+      "text": "Alte post main building events",
+      "intent": "find_event",
+      "target_location": "alte_post_main",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q096",
+      "text": "Is the student lounge open on weekends?",
+      "intent": "ask_hours",
+      "target_location": "student_lounge",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q097",
+      "text": "Cafeteria timings",
+      "intent": "ask_hours",
+      "target_location": "cafeteria",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q098",
+      "text": "How do I contact the visa & immigration office?",
+      "intent": "ask_contact",
+      "target_location": "visa_immigration",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q099",
+      "text": "Can you describe the accommodation services office?",
+      "intent": "ask_description",
+      "target_location": "accommodation_office",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q100",
+      "text": "Is there anything on at the lecture hall a today?",
+      "intent": "find_event",
+      "target_location": "lecture_hall_a",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q101",
+      "text": "Tell me about the cafeteria",
+      "intent": "ask_description",
+      "target_location": "cafeteria",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q102",
+      "text": "Rooftop terrace location",
+      "intent": "find_location",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q103",
+      "text": "What's happening at the it laboratory this week?",
+      "intent": "find_event",
+      "target_location": "it_laboratory",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q104",
+      "text": "Where's the lecture hall b?",
+      "intent": "find_location",
+      "target_location": "lecture_hall_b",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q105",
+      "text": "Where is alte post main building located?",
+      "intent": "find_location",
+      "target_location": "alte_post_main",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q106",
+      "text": "Can you tell me where the reception desk is?",
+      "intent": "find_location",
+      "target_location": "reception",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q107",
+      "text": "Which floor is the accommodation services office on?",
+      "intent": "find_location",
+      "target_location": "accommodation_office",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q108",
+      "text": "Any upcoming events at the career services office?",
+      "intent": "find_event",
+      "target_location": "career_services",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q109",
+      "text": "Tell me about the alte post main building",
+      "intent": "ask_description",
+      "target_location": "alte_post_main",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q110",
+      "text": "Are there any events at the lecture hall b?",
+      "intent": "find_event",
+      "target_location": "lecture_hall_b",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q111",
+      "text": "Where is the audio & visual studio?",
+      "intent": "find_location",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q112",
+      "text": "Where is cafeteria located?",
+      "intent": "find_location",
+      "target_location": "cafeteria",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q113",
+      "text": "Are there any events at the visa & immigration office?",
+      "intent": "find_event",
+      "target_location": "visa_immigration",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q114",
+      "text": "Where is language support centre located?",
+      "intent": "find_location",
+      "target_location": "language_support_centre",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q115",
+      "text": "What is the phone number for the language support centre?",
+      "intent": "ask_contact",
+      "target_location": "language_support_centre",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q116",
+      "text": "Is the it laboratory open on Sundays?",
+      "intent": "ask_hours",
+      "target_location": "it_laboratory",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q117",
+      "text": "Who do I email at the accommodation services office?",
+      "intent": "ask_contact",
+      "target_location": "accommodation_office",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q118",
+      "text": "Is there anything on at the visa & immigration office today?",
+      "intent": "find_event",
+      "target_location": "visa_immigration",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q119",
+      "text": "Is the language support centre open today?",
+      "intent": "ask_hours",
+      "target_location": "language_support_centre",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q120",
+      "text": "Is the library & quiet study area open today?",
+      "intent": "ask_hours",
+      "target_location": "library_reading_room",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q121",
+      "text": "How can I reach the reception desk?",
+      "intent": "ask_contact",
+      "target_location": "reception",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q122",
+      "text": "Where is lecture hall b located?",
+      "intent": "find_location",
+      "target_location": "lecture_hall_b",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q123",
+      "text": "What's happening at the alte post main building this week?",
+      "intent": "find_event",
+      "target_location": "alte_post_main",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q124",
+      "text": "Email for the student lounge?",
+      "intent": "ask_contact",
+      "target_location": "student_lounge",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q125",
+      "text": "How do I walk to the accommodation services office from reception?",
+      "intent": "ask_directions",
+      "target_location": "accommodation_office",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q126",
+      "text": "Point me to the library & quiet study area please",
+      "intent": "find_location",
+      "target_location": "library_reading_room",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q127",
+      "text": "Who do I email at the rooftop terrace?",
+      "intent": "ask_contact",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q128",
+      "text": "Where is the lecture hall a?",
+      "intent": "find_location",
+      "target_location": "lecture_hall_a",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q129",
+      "text": "Point me to the visa & immigration office please",
+      "intent": "find_location",
+      "target_location": "visa_immigration",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q130",
+      "text": "Can you tell me where the visa & immigration office is?",
+      "intent": "find_location",
+      "target_location": "visa_immigration",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q131",
+      "text": "What kind of place is the cafeteria?",
+      "intent": "ask_description",
+      "target_location": "cafeteria",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q132",
+      "text": "Where's the accommodation services office?",
+      "intent": "find_location",
+      "target_location": "accommodation_office",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q133",
+      "text": "Where's the career services office?",
+      "intent": "find_location",
+      "target_location": "career_services",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q134",
+      "text": "What kind of place is the rooftop terrace?",
+      "intent": "ask_description",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q135",
+      "text": "Best route to the reception desk?",
+      "intent": "ask_directions",
+      "target_location": "reception",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q136",
+      "text": "Visa & immigration office hours?",
+      "intent": "ask_hours",
+      "target_location": "visa_immigration",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q137",
+      "text": "Are there any events at the accommodation services office?",
+      "intent": "find_event",
+      "target_location": "accommodation_office",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q138",
+      "text": "Give me directions to the rooftop terrace",
+      "intent": "ask_directions",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q139",
+      "text": "Is the academic support centre open today?",
+      "intent": "ask_hours",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q140",
+      "text": "Is there anything on at the cafeteria today?",
+      "intent": "find_event",
+      "target_location": "cafeteria",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q141",
+      "text": "It laboratory timings",
+      "intent": "ask_hours",
+      "target_location": "it_laboratory",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q142",
+      "text": "How do I get to the cafeteria?",
+      "intent": "ask_directions",
+      "target_location": "cafeteria",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q143",
+      "text": "Lecture hall a timings",
+      "intent": "ask_hours",
+      "target_location": "lecture_hall_a",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q144",
+      "text": "Rooftop terrace description",
+      "intent": "ask_description",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q145",
+      "text": "Tell me about the student lounge",
+      "intent": "ask_description",
+      "target_location": "student_lounge",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q146",
+      "text": "What is the phone number for the it laboratory?",
+      "intent": "ask_contact",
+      "target_location": "it_laboratory",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q147",
+      "text": "When does the reception desk open?",
+      "intent": "ask_hours",
+      "target_location": "reception",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q148",
+      "text": "Contact details for the career services office",
+      "intent": "ask_contact",
+      "target_location": "career_services",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q149",
+      "text": "Can you describe the audio & visual studio?",
+      "intent": "ask_description",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q150",
+      "text": "Can you tell me where the career services office is?",
+      "intent": "find_location",
+      "target_location": "career_services",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q151",
+      "text": "What kind of place is the language support centre?",
+      "intent": "ask_description",
+      "target_location": "language_support_centre",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q152",
+      "text": "Tell me about the it laboratory",
+      "intent": "ask_description",
+      "target_location": "it_laboratory",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q153",
+      "text": "I'm looking for the alte post main building",
+      "intent": "find_location",
+      "target_location": "alte_post_main",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q154",
+      "text": "Student lounge location",
+      "intent": "find_location",
+      "target_location": "student_lounge",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q155",
+      "text": "What is the academic support centre?",
+      "intent": "ask_description",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q156",
+      "text": "What's happening at the lecture hall a this week?",
+      "intent": "find_event",
+      "target_location": "lecture_hall_a",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q157",
+      "text": "Can I use the career services office in the evening?",
+      "intent": "ask_hours",
+      "target_location": "career_services",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q158",
+      "text": "Where is accommodation services office located?",
+      "intent": "find_location",
+      "target_location": "accommodation_office",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q159",
+      "text": "Rooftop terrace events",
+      "intent": "find_event",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q160",
+      "text": "What time does the rooftop terrace shut?",
+      "intent": "ask_hours",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q161",
+      "text": "Is the audio & visual studio open on weekends?",
+      "intent": "ask_hours",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q162",
+      "text": "Visa & immigration office description",
+      "intent": "ask_description",
+      "target_location": "visa_immigration",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q163",
+      "text": "Is the alte post main building open today?",
+      "intent": "ask_hours",
+      "target_location": "alte_post_main",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q164",
+      "text": "Is the rooftop terrace open today?",
+      "intent": "ask_hours",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q165",
+      "text": "How do I get to the visa & immigration office?",
+      "intent": "ask_directions",
+      "target_location": "visa_immigration",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q166",
+      "text": "Who works at the student lounge?",
+      "intent": "ask_contact",
+      "target_location": "student_lounge",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q167",
+      "text": "How do I contact the library & quiet study area?",
+      "intent": "ask_contact",
+      "target_location": "library_reading_room",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q168",
+      "text": "Give me directions to the visa & immigration office",
+      "intent": "ask_directions",
+      "target_location": "visa_immigration",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q169",
+      "text": "Is there anything on at the career services office today?",
+      "intent": "find_event",
+      "target_location": "career_services",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q170",
+      "text": "Navigate me to the it laboratory",
+      "intent": "ask_directions",
+      "target_location": "it_laboratory",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q171",
+      "text": "Student lounge description",
+      "intent": "ask_description",
+      "target_location": "student_lounge",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q172",
+      "text": "Where's the audio & visual studio?",
+      "intent": "find_location",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q173",
+      "text": "Navigate me to the cafeteria",
+      "intent": "ask_directions",
+      "target_location": "cafeteria",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q174",
+      "text": "Take me to the accommodation services office",
+      "intent": "ask_directions",
+      "target_location": "accommodation_office",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q175",
+      "text": "Is the it laboratory open today?",
+      "intent": "ask_hours",
+      "target_location": "it_laboratory",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q176",
+      "text": "Contact details for the library & quiet study area",
+      "intent": "ask_contact",
+      "target_location": "library_reading_room",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q177",
+      "text": "How do I find the language support centre?",
+      "intent": "find_location",
+      "target_location": "language_support_centre",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q178",
+      "text": "What's happening at the student lounge this week?",
+      "intent": "find_event",
+      "target_location": "student_lounge",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q179",
+      "text": "Can I use the audio & visual studio in the evening?",
+      "intent": "ask_hours",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q180",
+      "text": "Lecture hall a description",
+      "intent": "ask_description",
+      "target_location": "lecture_hall_a",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q181",
+      "text": "Directions to audio & visual studio",
+      "intent": "ask_directions",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q182",
+      "text": "Describe the audio & visual studio",
+      "intent": "ask_description",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q183",
+      "text": "Where is the rooftop terrace?",
+      "intent": "find_location",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q184",
+      "text": "How do I find the group study room 2.04?",
+      "intent": "find_location",
+      "target_location": "group_study_room_204",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q185",
+      "text": "Where's the student lounge?",
+      "intent": "find_location",
+      "target_location": "student_lounge",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q186",
+      "text": "Who works at the rooftop terrace?",
+      "intent": "ask_contact",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q187",
+      "text": "How do I walk to the career services office from reception?",
+      "intent": "ask_directions",
+      "target_location": "career_services",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q188",
+      "text": "Lecture hall a — where?",
+      "intent": "find_location",
+      "target_location": "lecture_hall_a",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q189",
+      "text": "Who do I email at the academic support centre?",
+      "intent": "ask_contact",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q190",
+      "text": "Who works at the it laboratory?",
+      "intent": "ask_contact",
+      "target_location": "it_laboratory",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q191",
+      "text": "Contact details for the reception desk",
+      "intent": "ask_contact",
+      "target_location": "reception",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q192",
+      "text": "Describe the reception desk",
+      "intent": "ask_description",
+      "target_location": "reception",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q193",
+      "text": "Where is the it laboratory?",
+      "intent": "find_location",
+      "target_location": "it_laboratory",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q194",
+      "text": "How do I find the it laboratory?",
+      "intent": "find_location",
+      "target_location": "it_laboratory",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q195",
+      "text": "When does the language support centre close?",
+      "intent": "ask_hours",
+      "target_location": "language_support_centre",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q196",
+      "text": "Navigate me to the academic support centre",
+      "intent": "ask_directions",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "casual"
+    },
+    {
+      "id": "q197",
+      "text": "How do I find the rooftop terrace?",
+      "intent": "find_location",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q198",
+      "text": "Email for the visa & immigration office?",
+      "intent": "ask_contact",
+      "target_location": "visa_immigration",
+      "phrasing_style": "abbreviated"
+    },
+    {
+      "id": "q199",
+      "text": "Give me directions to the student lounge",
+      "intent": "ask_directions",
+      "target_location": "student_lounge",
+      "phrasing_style": "formal"
+    },
+    {
+      "id": "q200",
+      "text": "What does the reception desk do?",
+      "intent": "ask_description",
+      "target_location": "reception",
+      "phrasing_style": "casual"
+    }
+  ]
+}

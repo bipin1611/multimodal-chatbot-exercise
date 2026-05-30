@@ -1,0 +1,48 @@
+# Keep the Docker build context small.
+
+# --- VCS ---
+.git
+.gitignore
+
+# --- Local virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Python caches ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- ML artefacts: keep the four directories the chatbot needs at runtime,
+# --- exclude transient training outputs that can be regenerated.
+checkpoints/
+runs/
+logs/
+
+# Trained components consumed by app/streamlit_app.py are explicitly allowed:
+#   models/kb_text_index/        (CLIP+FAISS KB embeddings, Section 4.1)
+#   models/campus_image_index/   (CLIP+FAISS campus image embeddings)
+#   models/intent_classifier/    (fine-tuned DistilBERT, Section 4.2)
+#   models/fusion_mlp/           (fusion MLP, Section 4.3)
+# These are required for the dockerised chatbot to run end-to-end.
+
+# --- Project artefacts not needed at runtime ---
+docs/
+notebooks/
+*.md
+!README.md
+MMC*.pdf
+Screenshot*.png
+
+# --- Secrets ---
+.env
+*.key
+.streamlit/secrets.toml

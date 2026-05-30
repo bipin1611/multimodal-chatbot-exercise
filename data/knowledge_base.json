@@ -1,0 +1,382 @@
+{
+  "metadata": {
+    "campus": "Berlin School of Business and Innovation (BSBI) – Berlin Campus",
+    "building": "Alte Post (historic post office)",
+    "address": "Karl-Marx-Straße 97-99, 12043 Berlin, Germany",
+    "district": "Neukölln",
+    "total_floor_area_m2": 17000,
+    "contact": {
+      "phone": "+49 305 85840959",
+      "email": "info@berlinsbi.com",
+      "general_hours": "10:00–17:00 (Mon–Fri)"
+    },
+    "source_notes": {
+      "real_fields": "Building name (Alte Post), address, district, floor area, general contact hours, contact details, and the existence of the following facilities are taken from berlinsbi.com (Campus, Contact and About pages): Audio/Visual Studio, IT Laboratory, Cafeteria, Lounge area, Rooftop terrace, Academic Support Centre, Career Services, Language Support, Visa & Immigration, Accommodation services.",
+      "invented_fields": "Lecture-hall names/numbers, library/reading room, group study room, faculty office locations, innovation lab, prayer & reflection room, per-facility opening hours, GPS coordinates of sub-rooms, and all listed events are realistic fictional data, permitted by the assignment brief (Section 2.3) where it states: 'You may invent realistic fictional data if a real campus dataset is not available.'",
+      "coordinate_note": "All sub-locations share the building's approximate GPS coordinates (Alte Post, Karl-Marx-Straße 97-99). Floor and room references serve as the relative map reference required by the assignment."
+    },
+    "record_count": 20,
+    "schema_version": "1.0",
+    "last_updated": "2026-05-19"
+  },
+
+  "locations": [
+    {
+      "id": "alte_post_main",
+      "name": "Alte Post Main Building",
+      "category": "main_building",
+      "description": "The historic Alte Post (Old Post Office) is the main BSBI Berlin campus building, a heritage-listed structure offering 17,000 m² of modern academic space across multiple floors in Neukölln.",
+      "opening_hours": {
+        "mon_fri": "08:00–20:00",
+        "sat": "09:00–14:00",
+        "sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "Karl-Marx-Straße 97-99, 12043 Berlin (Neukölln). Nearest U-Bahn: Rathaus Neukölln (U7).",
+      "events": [],
+      "source": "real"
+    },
+    {
+      "id": "reception",
+      "name": "Main Reception Desk",
+      "category": "student_service",
+      "description": "Front-of-house reception handling visitor sign-in, student ID issuance, lost and found, and general enquiries at the ground floor entrance.",
+      "opening_hours": {
+        "mon_fri": "10:00–17:00",
+        "sat_sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "Ground floor, immediately inside the main entrance.",
+      "events": [],
+      "source": "real"
+    },
+    {
+      "id": "cafeteria",
+      "name": "BSBI Cafeteria",
+      "category": "cafeteria",
+      "description": "On-campus cafeteria serving hot meals, sandwiches, salads, coffee and vegetarian/vegan options for students and staff.",
+      "opening_hours": {
+        "mon_fri": "08:00–16:00",
+        "sat_sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "Ground floor, west wing.",
+      "events": [
+        {
+          "name": "Welcome BBQ on the Rooftop",
+          "date": "2026-06-05",
+          "time": "17:00–20:00",
+          "description": "Outdoor BBQ and networking evening for current and incoming students hosted jointly with the Cafeteria team."
+        }
+      ],
+      "source": "real"
+    },
+    {
+      "id": "audio_visual_studio",
+      "name": "Audio & Visual Studio",
+      "category": "studio",
+      "description": "Professional audio and video production studio with green-screen, lighting rig, and recording booth, used for media projects and student showreels.",
+      "opening_hours": {
+        "mon_fri": "10:00–18:00",
+        "sat_sun": "by booking"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "First floor, room 1.12.",
+      "events": [
+        {
+          "name": "Podcasting Workshop",
+          "date": "2026-05-29",
+          "time": "14:00–16:00",
+          "description": "Hands-on introduction to recording and editing a student podcast."
+        }
+      ],
+      "source": "real"
+    },
+    {
+      "id": "it_laboratory",
+      "name": "IT Laboratory",
+      "category": "lab",
+      "description": "Dedicated computer lab equipped with high-spec workstations for Computer Science & Informatics coursework, programming labs and group projects.",
+      "opening_hours": {
+        "mon_fri": "09:00–20:00",
+        "sat": "10:00–14:00",
+        "sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "Second floor, room 2.08.",
+      "events": [
+        {
+          "name": "Tech Talk: AI in Industry",
+          "date": "2026-05-28",
+          "time": "18:00–19:30",
+          "description": "Guest lecture on applied AI in European industry hosted by the CS & Informatics faculty."
+        }
+      ],
+      "source": "real"
+    },
+    {
+      "id": "rooftop_terrace",
+      "name": "Rooftop Terrace",
+      "category": "recreational",
+      "description": "Open rooftop with seating, planters and views over Neukölln. Used for breaks, summer events and outdoor study.",
+      "opening_hours": {
+        "mon_fri": "10:00–19:00 (weather permitting)",
+        "sat_sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "Top floor, accessible via main staircase and lift.",
+      "events": [
+        {
+          "name": "Summer Networking Evening",
+          "date": "2026-06-13",
+          "time": "18:00–21:00",
+          "description": "End-of-semester networking with alumni and industry partners."
+        }
+      ],
+      "source": "real"
+    },
+    {
+      "id": "student_lounge",
+      "name": "Student Lounge",
+      "category": "lounge",
+      "description": "Informal seating area with sofas, charging points and table-football for student breaks and casual group work.",
+      "opening_hours": {
+        "mon_fri": "08:00–20:00",
+        "sat": "09:00–14:00",
+        "sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "Ground floor, east wing.",
+      "events": [],
+      "source": "real"
+    },
+    {
+      "id": "academic_support_centre",
+      "name": "Academic Support Centre",
+      "category": "student_service",
+      "description": "Drop-in centre offering academic writing support, study skills coaching, referencing help and one-to-one tutoring.",
+      "opening_hours": {
+        "mon_fri": "10:00–17:00",
+        "sat_sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "First floor, room 1.05.",
+      "events": [
+        {
+          "name": "Harvard Referencing Workshop",
+          "date": "2026-06-02",
+          "time": "11:00–12:30",
+          "description": "Bring your assignment draft – step-by-step session on Harvard referencing for the final submission window."
+        }
+      ],
+      "source": "real"
+    },
+    {
+      "id": "career_services",
+      "name": "Career Services Office",
+      "category": "student_service",
+      "description": "Career coaching, CV and cover letter reviews, mock interviews, internship and job-board access, plus employer events.",
+      "opening_hours": {
+        "mon_fri": "10:00–17:00",
+        "sat_sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "First floor, room 1.07.",
+      "events": [
+        {
+          "name": "Spring Career Fair",
+          "date": "2026-06-12",
+          "time": "11:00–16:00",
+          "description": "Meet 30+ employers from tech, finance and creative industries across the Main Building and Rooftop Terrace."
+        }
+      ],
+      "source": "real"
+    },
+    {
+      "id": "visa_immigration",
+      "name": "Visa & Immigration Office",
+      "category": "student_service",
+      "description": "Assistance for international students with German student-visa applications, residence-permit appointments and Anmeldung guidance.",
+      "opening_hours": {
+        "mon_fri": "10:00–13:00 (appointments) / 13:30–17:00 (drop-in)",
+        "sat_sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "First floor, room 1.09.",
+      "events": [],
+      "source": "real"
+    },
+    {
+      "id": "language_support_centre",
+      "name": "Language Support Centre",
+      "category": "student_service",
+      "description": "German language classes for international students plus Telc exam preparation and language exchange events.",
+      "opening_hours": {
+        "mon_fri": "10:00–17:00",
+        "sat_sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "First floor, room 1.11.",
+      "events": [
+        {
+          "name": "German Conversation Café",
+          "date": "2026-05-26",
+          "time": "16:00–17:30",
+          "description": "Weekly informal German speaking practice with native-speaker volunteers."
+        }
+      ],
+      "source": "real"
+    },
+    {
+      "id": "accommodation_office",
+      "name": "Accommodation Services Office",
+      "category": "student_service",
+      "description": "Help finding student accommodation in Berlin, deposit guidance, partner-housing listings and dispute mediation.",
+      "opening_hours": {
+        "mon_fri": "10:00–17:00",
+        "sat_sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "First floor, room 1.04.",
+      "events": [],
+      "source": "real"
+    },
+    {
+      "id": "library_reading_room",
+      "name": "Library & Quiet Study Area",
+      "category": "library",
+      "description": "Reference library and silent-study reading room with print collection, e-resources access and individual study carrels.",
+      "opening_hours": {
+        "mon_fri": "08:00–20:00",
+        "sat": "10:00–16:00",
+        "sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "Second floor, room 2.01.",
+      "events": [
+        {
+          "name": "Finals Extended Hours",
+          "date": "2026-06-09",
+          "time": "08:00–22:00",
+          "description": "Extended daily opening hours during the final examination week (9–13 June)."
+        }
+      ],
+      "source": "invented"
+    },
+    {
+      "id": "lecture_hall_a",
+      "name": "Lecture Hall A",
+      "category": "lecture_hall",
+      "description": "Main tiered lecture theatre seating ~120, equipped with dual projectors, microphone system and lecture-capture cameras.",
+      "opening_hours": {
+        "mon_fri": "08:00–20:00",
+        "sat_sun": "by booking"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "Ground floor, room 0.10.",
+      "events": [
+        {
+          "name": "Master's Open Day",
+          "date": "2026-06-07",
+          "time": "10:00–14:00",
+          "description": "Information sessions for prospective MSc applicants across all Berlin-based programmes."
+        }
+      ],
+      "source": "invented"
+    },
+    {
+      "id": "lecture_hall_b",
+      "name": "Lecture Hall B",
+      "category": "lecture_hall",
+      "description": "Mid-size lecture theatre seating ~60 with flat-floor flexible layout suitable for seminars and workshops.",
+      "opening_hours": {
+        "mon_fri": "08:00–20:00",
+        "sat_sun": "by booking"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "First floor, room 1.10.",
+      "events": [],
+      "source": "invented"
+    },
+    {
+      "id": "group_study_room_204",
+      "name": "Group Study Room 2.04",
+      "category": "study_room",
+      "description": "Bookable group study room seating 6–8 with whiteboard, screen-share display and HDMI/USB-C connections.",
+      "opening_hours": {
+        "mon_fri": "08:00–20:00",
+        "sat": "10:00–14:00",
+        "sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "Second floor, room 2.04.",
+      "events": [],
+      "source": "invented"
+    },
+    {
+      "id": "cs_faculty_office",
+      "name": "Computer Science & Informatics Faculty Office",
+      "category": "faculty_office",
+      "description": "Administrative and academic office for the Faculty of Computer Science & Informatics – programme coordinators, lecturers and student advising.",
+      "opening_hours": {
+        "mon_fri": "10:00–17:00",
+        "sat_sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "Second floor, room 2.12.",
+      "events": [],
+      "source": "real"
+    },
+    {
+      "id": "business_faculty_office",
+      "name": "Economics & Business Administration Faculty Office",
+      "category": "faculty_office",
+      "description": "Administrative and academic office for the Faculty of Economics & Business Administration – programme coordinators, lecturers and student advising.",
+      "opening_hours": {
+        "mon_fri": "10:00–17:00",
+        "sat_sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "Third floor, room 3.02.",
+      "events": [],
+      "source": "real"
+    },
+    {
+      "id": "innovation_lab",
+      "name": "Innovation Lab & Co-working Space",
+      "category": "lab",
+      "description": "Open co-working area for entrepreneurship modules, hackathons and student startup teams, with pitch corner and prototyping desks.",
+      "opening_hours": {
+        "mon_fri": "09:00–20:00",
+        "sat": "10:00–14:00",
+        "sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "Third floor, room 3.05.",
+      "events": [
+        {
+          "name": "BSBI Startup Pitch Night",
+          "date": "2026-06-10",
+          "time": "18:00–20:30",
+          "description": "Final-round pitches from student-led startup teams in front of an invited investor panel."
+        }
+      ],
+      "source": "invented"
+    },
+    {
+      "id": "prayer_reflection_room",
+      "name": "Prayer & Reflection Room",
+      "category": "prayer_room",
+      "description": "Quiet, non-denominational prayer and reflection space available to all students and staff.",
+      "opening_hours": {
+        "mon_fri": "08:00–20:00",
+        "sat": "09:00–14:00",
+        "sun": "closed"
+      },
+      "coordinates": {"lat": 52.4793, "lng": 13.4392},
+      "relative_reference": "Second floor, room 2.06.",
+      "events": [],
+      "source": "invented"
+    }
+  ]
+}

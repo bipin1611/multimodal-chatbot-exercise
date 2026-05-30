@@ -1,0 +1,419 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Section 2.2 — Ground-truth manifest for synthetic voice queries. Each entry pairs an audio file with its reference transcript (for Whisper Word Error Rate measurement) and accent label (for the Section 7 accent-bias evaluation).",
+  "engine": "gTTS",
+  "language": "en",
+  "accents": [
+    "us_english",
+    "uk_english",
+    "australian_english",
+    "indian_english",
+    "irish_english",
+    "south_african_english"
+  ],
+  "total_clips": 40,
+  "seed": 42,
+  "generated_by": "scripts/generate_voice_queries.py",
+  "entries": [
+    {
+      "id": "q118",
+      "text": "Is there anything on at the visa & immigration office today?",
+      "intent": "find_event",
+      "target_location": "visa_immigration",
+      "phrasing_style": "casual",
+      "accent": "us_english",
+      "tld": "com",
+      "file": "data/audio/find_event/q118_us_english.mp3"
+    },
+    {
+      "id": "q031",
+      "text": "What events are scheduled in the library & quiet study area?",
+      "intent": "find_event",
+      "target_location": "library_reading_room",
+      "phrasing_style": "formal",
+      "accent": "uk_english",
+      "tld": "co.uk",
+      "file": "data/audio/find_event/q031_uk_english.mp3"
+    },
+    {
+      "id": "q062",
+      "text": "Can I use the accommodation services office in the evening?",
+      "intent": "ask_hours",
+      "target_location": "accommodation_office",
+      "phrasing_style": "casual",
+      "accent": "australian_english",
+      "tld": "com.au",
+      "file": "data/audio/ask_hours/q062_australian_english.mp3"
+    },
+    {
+      "id": "q055",
+      "text": "Tell me about the academic support centre",
+      "intent": "ask_description",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "casual",
+      "accent": "indian_english",
+      "tld": "co.in",
+      "file": "data/audio/ask_description/q055_indian_english.mp3"
+    },
+    {
+      "id": "q024",
+      "text": "What events are scheduled in the academic support centre?",
+      "intent": "find_event",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "formal",
+      "accent": "irish_english",
+      "tld": "ie",
+      "file": "data/audio/find_event/q024_irish_english.mp3"
+    },
+    {
+      "id": "q162",
+      "text": "Visa & immigration office description",
+      "intent": "ask_description",
+      "target_location": "visa_immigration",
+      "phrasing_style": "abbreviated",
+      "accent": "south_african_english",
+      "tld": "co.za",
+      "file": "data/audio/ask_description/q162_south_african_english.mp3"
+    },
+    {
+      "id": "q042",
+      "text": "What are the opening hours of the rooftop terrace?",
+      "intent": "ask_hours",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "formal",
+      "accent": "us_english",
+      "tld": "com",
+      "file": "data/audio/ask_hours/q042_us_english.mp3"
+    },
+    {
+      "id": "q047",
+      "text": "Who works at the academic support centre?",
+      "intent": "ask_contact",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "casual",
+      "accent": "uk_english",
+      "tld": "co.uk",
+      "file": "data/audio/ask_contact/q047_uk_english.mp3"
+    },
+    {
+      "id": "q173",
+      "text": "Navigate me to the cafeteria",
+      "intent": "ask_directions",
+      "target_location": "cafeteria",
+      "phrasing_style": "casual",
+      "accent": "australian_english",
+      "tld": "com.au",
+      "file": "data/audio/ask_directions/q173_australian_english.mp3"
+    },
+    {
+      "id": "q199",
+      "text": "Give me directions to the student lounge",
+      "intent": "ask_directions",
+      "target_location": "student_lounge",
+      "phrasing_style": "formal",
+      "accent": "indian_english",
+      "tld": "co.in",
+      "file": "data/audio/ask_directions/q199_indian_english.mp3"
+    },
+    {
+      "id": "q155",
+      "text": "What is the academic support centre?",
+      "intent": "ask_description",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "formal",
+      "accent": "irish_english",
+      "tld": "ie",
+      "file": "data/audio/ask_description/q155_irish_english.mp3"
+    },
+    {
+      "id": "q079",
+      "text": "Academic support centre events",
+      "intent": "find_event",
+      "target_location": "academic_support_centre",
+      "phrasing_style": "abbreviated",
+      "accent": "south_african_english",
+      "tld": "co.za",
+      "file": "data/audio/find_event/q079_south_african_english.mp3"
+    },
+    {
+      "id": "q010",
+      "text": "How do I contact the accommodation services office?",
+      "intent": "ask_contact",
+      "target_location": "accommodation_office",
+      "phrasing_style": "formal",
+      "accent": "us_english",
+      "tld": "com",
+      "file": "data/audio/ask_contact/q010_us_english.mp3"
+    },
+    {
+      "id": "q041",
+      "text": "Is the student lounge open on Sundays?",
+      "intent": "ask_hours",
+      "target_location": "student_lounge",
+      "phrasing_style": "casual",
+      "accent": "uk_english",
+      "tld": "co.uk",
+      "file": "data/audio/ask_hours/q041_uk_english.mp3"
+    },
+    {
+      "id": "q056",
+      "text": "How do I get to the alte post main building?",
+      "intent": "ask_directions",
+      "target_location": "alte_post_main",
+      "phrasing_style": "formal",
+      "accent": "australian_english",
+      "tld": "com.au",
+      "file": "data/audio/ask_directions/q056_australian_english.mp3"
+    },
+    {
+      "id": "q131",
+      "text": "What kind of place is the cafeteria?",
+      "intent": "ask_description",
+      "target_location": "cafeteria",
+      "phrasing_style": "casual",
+      "accent": "indian_english",
+      "tld": "co.in",
+      "file": "data/audio/ask_description/q131_indian_english.mp3"
+    },
+    {
+      "id": "q108",
+      "text": "Any upcoming events at the career services office?",
+      "intent": "find_event",
+      "target_location": "career_services",
+      "phrasing_style": "casual",
+      "accent": "irish_english",
+      "tld": "ie",
+      "file": "data/audio/find_event/q108_irish_english.mp3"
+    },
+    {
+      "id": "q021",
+      "text": "Career services office hours?",
+      "intent": "ask_hours",
+      "target_location": "career_services",
+      "phrasing_style": "abbreviated",
+      "accent": "south_african_english",
+      "tld": "co.za",
+      "file": "data/audio/ask_hours/q021_south_african_english.mp3"
+    },
+    {
+      "id": "q054",
+      "text": "Any upcoming events at the audio & visual studio?",
+      "intent": "find_event",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "casual",
+      "accent": "us_english",
+      "tld": "com",
+      "file": "data/audio/find_event/q054_us_english.mp3"
+    },
+    {
+      "id": "q027",
+      "text": "Contact details for the audio & visual studio",
+      "intent": "ask_contact",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "formal",
+      "accent": "uk_english",
+      "tld": "co.uk",
+      "file": "data/audio/ask_contact/q027_uk_english.mp3"
+    },
+    {
+      "id": "q129",
+      "text": "Point me to the visa & immigration office please",
+      "intent": "find_location",
+      "target_location": "visa_immigration",
+      "phrasing_style": "casual",
+      "accent": "australian_english",
+      "tld": "com.au",
+      "file": "data/audio/find_location/q129_australian_english.mp3"
+    },
+    {
+      "id": "q156",
+      "text": "What's happening at the lecture hall a this week?",
+      "intent": "find_event",
+      "target_location": "lecture_hall_a",
+      "phrasing_style": "casual",
+      "accent": "indian_english",
+      "tld": "co.in",
+      "file": "data/audio/find_event/q156_indian_english.mp3"
+    },
+    {
+      "id": "q121",
+      "text": "How can I reach the reception desk?",
+      "intent": "ask_contact",
+      "target_location": "reception",
+      "phrasing_style": "formal",
+      "accent": "irish_english",
+      "tld": "ie",
+      "file": "data/audio/ask_contact/q121_irish_english.mp3"
+    },
+    {
+      "id": "q143",
+      "text": "Lecture hall a timings",
+      "intent": "ask_hours",
+      "target_location": "lecture_hall_a",
+      "phrasing_style": "abbreviated",
+      "accent": "south_african_english",
+      "tld": "co.za",
+      "file": "data/audio/ask_hours/q143_south_african_english.mp3"
+    },
+    {
+      "id": "q023",
+      "text": "Can you describe the lecture hall b?",
+      "intent": "ask_description",
+      "target_location": "lecture_hall_b",
+      "phrasing_style": "formal",
+      "accent": "us_english",
+      "tld": "com",
+      "file": "data/audio/ask_description/q023_us_english.mp3"
+    },
+    {
+      "id": "q188",
+      "text": "Lecture hall a — where?",
+      "intent": "find_location",
+      "target_location": "lecture_hall_a",
+      "phrasing_style": "abbreviated",
+      "accent": "uk_english",
+      "tld": "co.uk",
+      "file": "data/audio/find_location/q188_uk_english.mp3"
+    },
+    {
+      "id": "q036",
+      "text": "Language support centre description",
+      "intent": "ask_description",
+      "target_location": "language_support_centre",
+      "phrasing_style": "abbreviated",
+      "accent": "australian_english",
+      "tld": "com.au",
+      "file": "data/audio/ask_description/q036_australian_english.mp3"
+    },
+    {
+      "id": "q094",
+      "text": "Email for the career services office?",
+      "intent": "ask_contact",
+      "target_location": "career_services",
+      "phrasing_style": "abbreviated",
+      "accent": "indian_english",
+      "tld": "co.in",
+      "file": "data/audio/ask_contact/q094_indian_english.mp3"
+    },
+    {
+      "id": "q125",
+      "text": "How do I walk to the accommodation services office from reception?",
+      "intent": "ask_directions",
+      "target_location": "accommodation_office",
+      "phrasing_style": "formal",
+      "accent": "irish_english",
+      "tld": "ie",
+      "file": "data/audio/ask_directions/q125_irish_english.mp3"
+    },
+    {
+      "id": "q040",
+      "text": "Where is the computer science & informatics faculty office?",
+      "intent": "find_location",
+      "target_location": "cs_faculty_office",
+      "phrasing_style": "formal",
+      "accent": "south_african_english",
+      "tld": "co.za",
+      "file": "data/audio/find_location/q040_south_african_english.mp3"
+    },
+    {
+      "id": "q074",
+      "text": "What is the phone number for the alte post main building?",
+      "intent": "ask_contact",
+      "target_location": "alte_post_main",
+      "phrasing_style": "formal",
+      "accent": "us_english",
+      "tld": "com",
+      "file": "data/audio/ask_contact/q074_us_english.mp3"
+    },
+    {
+      "id": "q133",
+      "text": "Where's the career services office?",
+      "intent": "find_location",
+      "target_location": "career_services",
+      "phrasing_style": "casual",
+      "accent": "uk_english",
+      "tld": "co.uk",
+      "file": "data/audio/find_location/q133_uk_english.mp3"
+    },
+    {
+      "id": "q197",
+      "text": "How do I find the rooftop terrace?",
+      "intent": "find_location",
+      "target_location": "rooftop_terrace",
+      "phrasing_style": "formal",
+      "accent": "australian_english",
+      "tld": "com.au",
+      "file": "data/audio/find_location/q197_australian_english.mp3"
+    },
+    {
+      "id": "q148",
+      "text": "Contact details for the career services office",
+      "intent": "ask_contact",
+      "target_location": "career_services",
+      "phrasing_style": "formal",
+      "accent": "indian_english",
+      "tld": "co.in",
+      "file": "data/audio/ask_contact/q148_indian_english.mp3"
+    },
+    {
+      "id": "q187",
+      "text": "How do I walk to the career services office from reception?",
+      "intent": "ask_directions",
+      "target_location": "career_services",
+      "phrasing_style": "formal",
+      "accent": "irish_english",
+      "tld": "ie",
+      "file": "data/audio/ask_directions/q187_irish_english.mp3"
+    },
+    {
+      "id": "q008",
+      "text": "What is the accommodation services office?",
+      "intent": "ask_description",
+      "target_location": "accommodation_office",
+      "phrasing_style": "formal",
+      "accent": "south_african_english",
+      "tld": "co.za",
+      "file": "data/audio/ask_description/q008_south_african_english.mp3"
+    },
+    {
+      "id": "q122",
+      "text": "Where is lecture hall b located?",
+      "intent": "find_location",
+      "target_location": "lecture_hall_b",
+      "phrasing_style": "formal",
+      "accent": "us_english",
+      "tld": "com",
+      "file": "data/audio/find_location/q122_us_english.mp3"
+    },
+    {
+      "id": "q116",
+      "text": "Is the it laboratory open on Sundays?",
+      "intent": "ask_hours",
+      "target_location": "it_laboratory",
+      "phrasing_style": "casual",
+      "accent": "uk_english",
+      "tld": "co.uk",
+      "file": "data/audio/ask_hours/q116_uk_english.mp3"
+    },
+    {
+      "id": "q085",
+      "text": "Best route to the audio & visual studio?",
+      "intent": "ask_directions",
+      "target_location": "audio_visual_studio",
+      "phrasing_style": "casual",
+      "accent": "australian_english",
+      "tld": "com.au",
+      "file": "data/audio/ask_directions/q085_australian_english.mp3"
+    },
+    {
+      "id": "q193",
+      "text": "Where is the it laboratory?",
+      "intent": "find_location",
+      "target_location": "it_laboratory",
+      "phrasing_style": "formal",
+      "accent": "indian_english",
+      "tld": "co.in",
+      "file": "data/audio/find_location/q193_indian_english.mp3"
+    }
+  ]
+}

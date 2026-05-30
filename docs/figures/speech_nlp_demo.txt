@@ -1,0 +1,66 @@
+Section 4.2 — Speech + NLP end-to-end demo
+========================================================================
+
+Clip 1  (australian_english)  q056_australian_english.mp3
+  ground-truth text   : 'How do I get to the alte post main building?'
+  whisper transcript  : 'How do I get to the Alta Post main building?'
+  WER                 : 0.100
+  ground-truth intent : ask_directions
+  predicted intent ✓: ask_directions  (confidence 0.417)
+  QA question        : How do I get there?
+  QA answer          : 'sat : 09 : 00 – 14 : 00'  (score 0.222)
+  matched KB location : Alte Post Main Building (id=alte_post_main)
+
+Clip 2  (indian_english)  q199_indian_english.mp3
+  ground-truth text   : 'Give me directions to the student lounge'
+  whisper transcript  : 'Give me directions to the student lounge.'
+  WER                 : 0.143
+  ground-truth intent : ask_directions
+  predicted intent ✓: ask_directions  (confidence 0.435)
+  QA question        : How do I get there?
+  QA answer          : 'Informal seating area with sofas, charging points and table - football for student breaks and casual group work'  (score 0.104)
+  matched KB location : Student Lounge (id=student_lounge)
+
+Clip 3  (irish_english)  q121_irish_english.mp3
+  ground-truth text   : 'How can I reach the reception desk?'
+  whisper transcript  : 'How can I reach the reception desk?'
+  WER                 : 0.000
+  ground-truth intent : ask_contact
+  predicted intent ✗: ask_directions  (confidence 0.338)
+  QA question        : How do I get there?
+  QA answer          : 'student'  (score 0.000)
+  matched KB location : Main Reception Desk (id=reception)
+
+Clip 4  (south_african_english)  q008_south_african_english.mp3
+  ground-truth text   : 'What is the accommodation services office?'
+  whisper transcript  : 'What is the accommodation services office?'
+  WER                 : 0.000
+  ground-truth intent : ask_description
+  predicted intent ✓: ask_description  (confidence 0.488)
+  QA question        : What is the description?
+  QA answer          : 'Help finding student accommodation in Berlin, deposit guidance, partner - housing listings and dispute mediation'  (score 0.482)
+  matched KB location : Accommodation Services Office (id=accommodation_office)
+
+Clip 5  (uk_english)  q031_uk_english.mp3
+  ground-truth text   : 'What events are scheduled in the library & quiet study area?'
+  whisper transcript  : 'What events are scheduled in the library and quiet study area?'
+  WER                 : 0.091
+  ground-truth intent : find_event
+  predicted intent ✓: find_event  (confidence 0.617)
+  QA question        : What events are scheduled?
+  QA answer          : 'Finals Extended Hours on 2026 - 06 - 09'  (score 0.524)
+  matched KB location : Library & Quiet Study Area (id=library_reading_room)
+
+Clip 6  (us_english)  q118_us_english.mp3
+  ground-truth text   : 'Is there anything on at the visa & immigration office today?'
+  whisper transcript  : 'Is there anything on at the Visa and Immigration Office today?'
+  WER                 : 0.091
+  ground-truth intent : find_event
+  predicted intent ✓: find_event  (confidence 0.648)
+  QA question        : What events are scheduled?
+  QA answer          : 'residence - permit appointments and Anmeldung guidance'  (score 0.189)
+  matched KB location : Visa & Immigration Office (id=visa_immigration)
+
+Summary:
+  average WER across 6 clips : 0.071
+  intent accuracy                       : 5/6  (83.3%)

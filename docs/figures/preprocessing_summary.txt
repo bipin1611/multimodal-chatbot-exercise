@@ -1,0 +1,21 @@
+Section 3 — Preprocessing summary
+============================================================
+
+Text pipeline:
+  train queries     : 160
+  validation queries: 40
+  illustrated samples: 3
+
+Audio pipeline:
+  example clip      : data/audio/find_event/q118_us_english.mp3
+  duration (s)      : 3.91
+  sample rate (Hz)  : 16000
+  MFCC tensor shape : [40, 200]
+  intent / accent   : find_event / us_english
+
+Image pipeline:
+  example image           : data\images\main_building\alte_post_exterior.jpg
+  inference tensor shape  : [3, 224, 224]
+  dataset size            : 50
+  first batch tensor shape: [8, 3, 224, 224]
+  first batch labels      : ['cafeteria', 'cafeteria', 'cafeteria', 'faculty_office', 'faculty_office', 'faculty_office', 'faculty_office', 'faculty_office']

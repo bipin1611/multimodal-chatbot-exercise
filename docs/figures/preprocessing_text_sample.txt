@@ -1,0 +1,35 @@
+Section 3.3 — Text preprocessing demonstration
+================================================================
+
+[ q001 | intent=find_event | target=reception ]
+  raw           : Are there any events at the reception desk?
+  cleaned       : are there any events at the reception desk?
+  tokens        : ['are', 'there', 'any', 'events', 'at', 'the', 'reception', 'desk']
+  no stop-words : ['events', 'reception', 'desk']
+  stems         : ['event', 'reception', 'desk']
+
+[ q002 | intent=find_event | target=library_reading_room ]
+  raw           : Library & quiet study area events
+  cleaned       : library & quiet study area events
+  tokens        : ['library', 'quiet', 'study', 'area', 'events']
+  no stop-words : ['library', 'quiet', 'study', 'area', 'events']
+  stems         : ['library', 'quiet', 'study', 'area', 'event']
+
+[ q003 | intent=find_location | target=academic_support_centre ]
+  raw           : I'm looking for the academic support centre
+  cleaned       : i'm looking for the academic support centre
+  tokens        : ["i'm", 'looking', 'for', 'the', 'academic', 'support', 'centre']
+  no stop-words : ["i'm", 'looking', 'academic', 'support', 'centre']
+  stems         : ["i'm", 'look', 'academic', 'support', 'centre']
+
+Stratified train/val split (seed=42, val_ratio=0.2)
+  train : 160
+  val   : 40
+
+Per-intent counts in train split:
+  ask_contact         21
+  ask_description     24
+  ask_directions      19
+  ask_hours           32
+  find_event          24
+  find_location       40

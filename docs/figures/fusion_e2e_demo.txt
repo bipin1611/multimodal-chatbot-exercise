@@ -1,0 +1,84 @@
+Section 4.3 — End-to-end multimodal chatbot demo
+========================================================================
+
+[1] image-only
+  scenario          : User uploads a photo of the cafeteria
+  modalities used   : image=True, audio=no, text=None
+  top match         : Lecture Hall A (confidence 0.212)
+  top-3 candidates  :
+      0.212  Lecture Hall A  [lecture_hall_a]
+      0.207  Main Reception Desk  [reception]
+      0.167  Alte Post Main Building  [alte_post_main]
+  matched KB record :
+    name        : Lecture Hall A
+    category    : lecture_hall
+    location    : Ground floor, room 0.10.
+    description : Main tiered lecture theatre seating ~120, equipped with dual projectors, microphone system and lecture-capture cameras.
+    opening     : mon_fri 08:00–20:00, sat_sun by booking
+    events      :
+      - Master's Open Day on 2026-06-07 (10:00–14:00)
+
+[2] text-only
+  scenario          : User types: 'when does the library open on saturday?'
+  modalities used   : image=False, audio=no, text='when does the library open on saturday?'
+  top match         : Student Lounge (confidence 0.258)
+  top-3 candidates  :
+      0.258  Student Lounge  [student_lounge]
+      0.116  BSBI Cafeteria  [cafeteria]
+      0.114  Main Reception Desk  [reception]
+  matched KB record :
+    name        : Student Lounge
+    category    : lounge
+    location    : Ground floor, east wing.
+    description : Informal seating area with sofas, charging points and table-football for student breaks and casual group work.
+    opening     : mon_fri 08:00–20:00, sat 09:00–14:00, sun closed
+
+[3] voice-only
+  scenario          : User records audio asking about the photo studio
+  modalities used   : image=False, audio=yes, text='Any upcoming events at the Audio and Visual Studio?'
+  whisper transcript: 'Any upcoming events at the Audio and Visual Studio?'
+  top match         : Audio & Visual Studio (confidence 0.872)
+  top-3 candidates  :
+      0.872  Audio & Visual Studio  [audio_visual_studio]
+      0.028  Career Services Office  [career_services]
+      0.026  Student Lounge  [student_lounge]
+  matched KB record :
+    name        : Audio & Visual Studio
+    category    : studio
+    location    : First floor, room 1.12.
+    description : Professional audio and video production studio with green-screen, lighting rig, and recording booth, used for media projects and student showreels.
+    opening     : mon_fri 10:00–18:00, sat_sun by booking
+    events      :
+      - Podcasting Workshop on 2026-05-29 (14:00–16:00)
+
+[4] image + text
+  scenario          : User uploads a rooftop photo AND types 'is it open today?'
+  modalities used   : image=True, audio=no, text='is it open today?'
+  top match         : BSBI Cafeteria (confidence 0.297)
+  top-3 candidates  :
+      0.297  BSBI Cafeteria  [cafeteria]
+      0.254  Main Reception Desk  [reception]
+      0.210  Rooftop Terrace  [rooftop_terrace]
+  matched KB record :
+    name        : BSBI Cafeteria
+    category    : cafeteria
+    location    : Ground floor, west wing.
+    description : On-campus cafeteria serving hot meals, sandwiches, salads, coffee and vegetarian/vegan options for students and staff.
+    opening     : mon_fri 08:00–16:00, sat_sun closed
+    events      :
+      - Welcome BBQ on the Rooftop on 2026-06-05 (17:00–20:00)
+
+[5] text-only (descriptive query)
+  scenario          : User types: 'tell me about the prayer and reflection room'
+  modalities used   : image=False, audio=no, text='tell me about the prayer and reflection room'
+  top match         : Student Lounge (confidence 0.253)
+  top-3 candidates  :
+      0.253  Student Lounge  [student_lounge]
+      0.142  BSBI Cafeteria  [cafeteria]
+      0.125  Audio & Visual Studio  [audio_visual_studio]
+  matched KB record :
+    name        : Student Lounge
+    category    : lounge
+    location    : Ground floor, east wing.
+    description : Informal seating area with sofas, charging points and table-football for student breaks and casual group work.
+    opening     : mon_fri 08:00–20:00, sat 09:00–14:00, sun closed

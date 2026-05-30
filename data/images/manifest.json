@@ -1,0 +1,410 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Section 2.1 — Visual data manifest. Tracks the source URL, target category, filename and licensing assumption for every campus image used by the chatbot's CLIP+FAISS retrieval pipeline.",
+  "license_note": "Images sourced from berlinsbi.com and virtual-tour.berlinsbi.com are reproduced here under fair-dealing for non-commercial academic study (UK CDPA 1988 s.29 / German UrhG §60a). They are used solely to demonstrate the multimodal retrieval pipeline for this assignment and will not be redistributed. The virtual-tour images are 360° equirectangular thumbnails (single frame per panorama scene). This will be acknowledged in the Section 7 (Ethics & Regulatory) report.",
+  "category_index": [
+    "cafeteria",
+    "faculty_office",
+    "lab",
+    "lecture_hall",
+    "lounge",
+    "main_building",
+    "prayer_room",
+    "reception",
+    "recreational",
+    "student_service",
+    "studio"
+  ],
+  "items": [
+    {
+      "category": "main_building",
+      "filename": "alte_post_exterior.jpg",
+      "url": "https://www.berlinsbi.com/uploads/sites/2/2024/06/Alte-Post-outside.jpg?w=1024",
+      "source_page": "https://www.berlinsbi.com/campus/berlin",
+      "description": "Exterior view of the historic Alte Post building, BSBI Berlin's main campus."
+    },
+    {
+      "category": "main_building",
+      "filename": "alte_post_entrance.jpg",
+      "url": "https://www.berlinsbi.com/uploads/sites/2/2023/07/bsbi-entrance-area-alte-post.jpg?w=1024",
+      "source_page": "https://www.berlinsbi.com/campus/berlin",
+      "description": "Main entrance area of the Alte Post building."
+    },
+    {
+      "category": "main_building",
+      "filename": "alte_post_berlin_hp.webp",
+      "url": "https://www.berlinsbi.com/uploads/sites/2/2025/04/Berlin-HP-2025-1.webp?w=1024",
+      "source_page": "https://www.berlinsbi.com/de",
+      "description": "Berlin campus hero image (Alte Post)."
+    },
+    {
+      "category": "reception",
+      "filename": "bsbi_reception.jpg",
+      "url": "https://www.berlinsbi.com/uploads/sites/2/2023/09/bsbi-reception-area-alte-post.jpg?w=1024",
+      "source_page": "https://www.berlinsbi.com/campus/berlin",
+      "description": "Reception area inside the Alte Post building."
+    },
+    {
+      "category": "lecture_hall",
+      "filename": "alte_post_auditorium.jpg",
+      "url": "https://www.berlinsbi.com/uploads/sites/2/2024/06/Alte-Post-Auditorium.jpg",
+      "source_page": "https://www.berlinsbi.com/campus/berlin",
+      "description": "Main auditorium / lecture theatre at Alte Post."
+    },
+    {
+      "category": "cafeteria",
+      "filename": "bsbi_cafeteria.jpg",
+      "url": "https://www.berlinsbi.com/uploads/sites/2/2023/09/bsbi-cafe-area-alte-post.jpg?w=1024",
+      "source_page": "https://www.berlinsbi.com/campus/berlin",
+      "description": "Campus cafeteria and dining space."
+    },
+    {
+      "category": "lounge",
+      "filename": "bsbi_lounge.jpg",
+      "url": "https://www.berlinsbi.com/uploads/sites/2/2023/09/bsbi-lounge-area-alte-post-1.jpg?w=500",
+      "source_page": "https://www.berlinsbi.com/campus/berlin",
+      "description": "Student lounge / informal seating area."
+    },
+    {
+      "category": "lounge",
+      "filename": "alte_post_attic_lounge.jpg",
+      "url": "https://www.berlinsbi.com/uploads/sites/2/2023/07/altepost-space1-1.jpg?w=1024",
+      "source_page": "https://www.berlinsbi.com/campus/berlin",
+      "description": "Top-floor breakout space with exposed timber A-frame roof beams and informal colourful seating (green and yellow benches with low tables)."
+    },
+    {
+      "category": "main_building",
+      "filename": "alte_post_staircase.jpg",
+      "url": "https://www.berlinsbi.com/uploads/sites/2/2023/07/altepost-space2.jpg?w=1024",
+      "source_page": "https://www.berlinsbi.com/campus/berlin",
+      "description": "Black metal internal staircase with informal blue bench seating at the foot — internal circulation in the Alte Post building."
+    },
+    {
+      "category": "lecture_hall",
+      "filename": "alte_post_classroom.jpg",
+      "url": "https://www.berlinsbi.com/uploads/sites/2/2023/07/altepost-space5.jpg?w=1024",
+      "source_page": "https://www.berlinsbi.com/campus/berlin",
+      "description": "Modern classroom / seminar room with rows of yellow swivel chairs with built-in tablet desks."
+    },
+    {
+      "category": "main_building",
+      "filename": "vt_main_entrance_360.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_main-entrance-bsbi-berlin_6hlg6shcq/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "360° equirectangular view of the Alte Post main entrance from the street.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lecture_hall",
+      "filename": "vt_seminar_room_u_shape.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_bsbi-01_0cfsrispt/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Seminar room with U-shaped tables, projector and whiteboard.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lecture_hall",
+      "filename": "vt_classroom_1_active.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_bsbi-classroom-1_0vpkj1lvz/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Active classroom with seated students, projection screen and instructor.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lecture_hall",
+      "filename": "vt_classroom_2_active.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_bsbi-classroom-2_qfvhqkpip/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Active classroom with seated students and projection screen.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lecture_hall",
+      "filename": "vt_classroom_3_active.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_bsbi-classroom-3_htevhjjum/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Active classroom with seated students and projection screen.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "studio",
+      "filename": "vt_photo_studio_1.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_bsbi-photo-studio-1_uxlvvw1tg/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Photo studio with softboxes, lighting rig and people.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "studio",
+      "filename": "vt_photo_studio_2.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_bsbi-photo-studio-2_zybuqgqem/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Photo studio with backdrop, red prop chair and lighting equipment.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "main_building",
+      "filename": "vt_atrium_timber_beams.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_01_rnv6u5tbg/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Top-floor atrium / circulation area with exposed timber roof beams.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lecture_hall",
+      "filename": "vt_lecture_screen_session.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_02_hzacmuwfe/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Classroom with seated students facing a projector and lecturer.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "prayer_room",
+      "filename": "vt_prayer_reflection_room.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_03_a5cxgkpix/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Quiet reflection / prayer room with prayer mat and minimal furnishing.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "student_service",
+      "filename": "vt_first_aid_room.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_04_fxp1c9xxx/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "First-aid / wellness room with a treatment couch.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "faculty_office",
+      "filename": "vt_open_office_1.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_6_0m6iuykq6/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Open-plan office with workstations and large windows.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "faculty_office",
+      "filename": "vt_office_workstation.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_07_tum2reqpy/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Office space with desks, chairs and computer equipment.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "faculty_office",
+      "filename": "vt_open_office_2.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_08_bi97andb4/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Open-plan office with multiple staff workstations.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lab",
+      "filename": "vt_it_lab_workstations.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_09_hlihoezpa/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "IT laboratory with rows of student workstations.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lecture_hall",
+      "filename": "vt_classroom_rows.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_10_l16xg5lr8/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Classroom with rows of student tables and presentation display.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "faculty_office",
+      "filename": "vt_attic_open_office_1.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_11_q2tyietkj/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Top-floor open-plan office under exposed timber A-frame beams.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "faculty_office",
+      "filename": "vt_attic_open_office_2.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_12_xupqzd8ff/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Top-floor open-plan office with timber beams and shared desks.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "student_service",
+      "filename": "vt_info_counter.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_13_kc2p6yn3i/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Information counter / student service desk with mural wall.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lecture_hall",
+      "filename": "vt_seminar_screen.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_14_i8cazsprf/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Seminar room with students and presenter at front screen.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "faculty_office",
+      "filename": "vt_office_open_2.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_15_l5r4kkrhf/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Office with paired workstations and large windows.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lecture_hall",
+      "filename": "vt_seminar_tables.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_16_kqesr6am0/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Seminar room with multiple tables and projector screen.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "recreational",
+      "filename": "vt_rooftop_terrace_1.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_17_qlx0fcgcd/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Rooftop terrace with red railings and wooden decking.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lecture_hall",
+      "filename": "vt_seminar_audience.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_18_lnkljuey0/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Seminar room with audience and presenter.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "faculty_office",
+      "filename": "vt_small_office.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_19_xbxpvv3fo/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Small office with two workstations.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "main_building",
+      "filename": "vt_corridor_infoboards.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_20_vammtahhk/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Internal corridor with staircase and circular info-board wall display.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "reception",
+      "filename": "vt_welcome_reception.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_21_iffjvkwuj/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Reception area with 'WELCOME' wall mural and visitor seating.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "cafeteria",
+      "filename": "vt_cafe_vending_tables.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_22_cabk45hbs/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Cafeteria with communal tables, vending machines and graphic wall art.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "cafeteria",
+      "filename": "vt_cafe_arched_windows.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_23_jwwggpiwo/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Café / lounge with long communal tables and tall arched windows.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lecture_hall",
+      "filename": "vt_classroom_curved_desks.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_24_q4zpihdfw/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Classroom with curved table layout and presentation screen.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "recreational",
+      "filename": "vt_courtyard_red_brick.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_25_nctf8hskr/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Inner courtyard with red brick walls and wooden decking.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lounge",
+      "filename": "vt_history_wall_lounge.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_26_ncgjevoct/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Lounge with 'History of Alte Post' interpretive wall display.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "student_service",
+      "filename": "vt_admin_corridor.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_27_dqd3lepfe/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Administrative corridor with info displays and meeting area.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lecture_hall",
+      "filename": "vt_classroom_active_2.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_28_mnqhp9zbr/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Active classroom with seated students, lecturer and screen.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "faculty_office",
+      "filename": "vt_boardroom_1.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_29_stsud8zrn/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Boardroom with oval blue table, flags and skylight.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "lounge",
+      "filename": "vt_attic_blue_lounge.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_29-copy_7br7k4lwh/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Top-floor lounge / breakout space with timber beams and blue benches.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "faculty_office",
+      "filename": "vt_boardroom_2.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_30_t40gpaftf/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Boardroom with oval blue table and skylight (alternative angle).",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "recreational",
+      "filename": "vt_rooftop_terrace_2.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_31_qimbxt7hd/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Rooftop terrace under blue sky, wooden decking and red railings.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "main_building",
+      "filename": "vt_entrance_hall_brick.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_32_4o5rf8flu/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Entrance hall with brick walls and glass interior doors.",
+      "format": "360_equirectangular"
+    },
+    {
+      "category": "studio",
+      "filename": "vt_green_screen_studio.jpg",
+      "url": "https://virtual-tour.berlinsbi.com/indexdata/CMS_05_m2fvkrh31/thumbnail.jpg",
+      "source_page": "https://virtual-tour.berlinsbi.com/berlin",
+      "description": "Video studio with green screen, professional lighting and tripods.",
+      "format": "360_equirectangular"
+    }
+  ]
+}

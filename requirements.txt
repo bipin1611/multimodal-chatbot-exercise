@@ -1,0 +1,61 @@
+# =============================================================================
+# Smart Campus Tour & Information Multi-Modal Chatbot
+# Section 1 — Environment Setup (10%)
+#
+# Target Python: 3.13 (3.11 also works)
+# Tested on:    Windows 11 (CPU). All packages also work on Linux/macOS and in
+#               Google Colab. For CUDA builds of torch, install separately from
+#               https://pytorch.org/get-started/locally/ before pip install -r.
+# Notes:
+#   - numpy<2.4 pinned because numba (used by librosa) does not yet support it.
+#   - torch 2.6.0 is the first Python-3.13 CPU wheel on PyPI.
+# =============================================================================
+
+# ---- Deep learning (Section 1: PyTorch & TorchVision) -----------------------
+torch==2.6.0
+torchvision==0.21.0
+torchaudio==2.6.0
+
+# ---- Language models (Section 1: Transformers / Hugging Face) ---------------
+transformers>=4.46,<5.0
+datasets>=3.0,<4.0
+accelerate>=1.0,<2.0
+sentencepiece>=0.2.0
+tokenizers>=0.20
+
+# ---- Image processing (Section 1: OpenCV) -----------------------------------
+opencv-python>=4.10
+Pillow>=10.4
+
+# ---- Speech-to-text (Section 1: SpeechRecognition + Whisper) ----------------
+openai-whisper>=20240930
+SpeechRecognition>=3.10
+# Note: Whisper requires ffmpeg as a system binary. See README.md §Setup.
+
+# ---- Audio features (Section 1: Librosa) ------------------------------------
+librosa>=0.10.2
+soundfile>=0.12.1
+numpy>=1.26,<2.4    # numba/librosa do not yet support numpy 2.4
+
+# ---- Synthetic voice generation (Section 2.2 — text-to-speech for queries) --
+gTTS>=2.5
+
+# ---- Vector search (Section 4.1 — CLIP retrieval) ---------------------------
+faiss-cpu>=1.8
+ftfy>=6.2
+regex>=2024.5.15
+
+# ---- Web UI (Section 1: Streamlit) ------------------------------------------
+streamlit>=1.36
+streamlit-mic-recorder>=0.0.8
+
+# ---- Data exploration & evaluation (Sections 2, 5) --------------------------
+pandas>=2.2
+matplotlib>=3.9
+seaborn>=0.13
+scikit-learn>=1.5
+jiwer>=3.0          # Word Error Rate for Whisper (Section 5.3)
+
+# ---- Utilities ---------------------------------------------------------------
+tqdm>=4.66
+python-dotenv>=1.0

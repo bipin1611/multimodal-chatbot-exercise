@@ -1,0 +1,51 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Jupyter / Colab ---
+.ipynb_checkpoints/
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Project secrets ---
+.env
+*.key
+
+# --- ML artefacts (large; regenerate as needed) ---
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+models/
+checkpoints/
+runs/
+logs/
+wandb/
+
+# --- FAISS indexes (regeneratable from images + KB) ---
+*.faiss
+*.index
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Keep these data folders tracked but empty ---
+# (override the broad ignores above for the README placeholders)
+!data/.gitkeep

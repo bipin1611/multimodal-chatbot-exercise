@@ -1,0 +1,20 @@
+Section 4.2 — DistilBERT intent classifier — final validation metrics
+========================================================================
+  accuracy  : 0.975
+  precision : 0.972  (macro)
+  recall    : 0.967  (macro)
+  f1        : 0.966  (macro)
+
+Per-class report:
+                 precision    recall  f1-score   support
+
+  find_location      1.000     1.000     1.000        10
+      ask_hours      1.000     1.000     1.000         8
+     find_event      1.000     1.000     1.000         6
+    ask_contact      1.000     0.800     0.889         5
+ask_description      1.000     1.000     1.000         6
+ ask_directions      0.833     1.000     0.909         5
+
+       accuracy                          0.975        40
+      macro avg      0.972     0.967     0.966        40
+   weighted avg      0.979     0.975     0.975        40
